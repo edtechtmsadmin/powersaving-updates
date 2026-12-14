@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PowerSaving 1.0.1 — Download</title>
+<style>
+  :root { --ink:#26245e; --text:#1d1c38; --muted:#64637f; --ground:#f1f2f7; --line:#e1e2ec; --red:#c7303a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--ground); color:var(--text); font:16px/1.55 "Segoe UI", -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
+  .wrap { max-width:880px; margin:0 auto; padding:56px 24px 72px; }
+  header { display:flex; align-items:center; gap:18px; margin-bottom:36px; }
+  h1 { font:600 34px/1.1 Bahnschrift, "DIN Alternate", "Segoe UI", sans-serif; margin:0; color:var(--ink); }
+  header p { margin:4px 0 0; color:var(--muted); }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:18px; }
+  .card { background:#fff; border-radius:14px; padding:26px; box-shadow:0 1px 2px rgba(38,36,94,.05), 0 14px 34px -20px rgba(38,36,94,.25); display:grid; gap:10px; align-content:start; }
+  .card h2 { margin:0; font:600 20px Bahnschrift, "Segoe UI", sans-serif; }
+  .card p { margin:0; color:var(--muted); font-size:14.5px; }
+  .btn { display:inline-flex; justify-content:center; align-items:center; height:46px; padding:0 20px; border-radius:9px; background:var(--ink); color:#fff; text-decoration:none; font-weight:600; margin-top:6px; }
+  .btn:hover { background:#3a3880; }
+  .btn.ghost { background:#fff; color:var(--ink); border:1px solid var(--line); }
+  .meta { font-size:12.5px; color:var(--muted); }
+  section.notes { background:#fff; border-radius:14px; padding:28px 30px; margin-top:28px; }
+  section.notes h3 { font:600 16px Bahnschrift, "Segoe UI", sans-serif; margin:18px 0 6px; color:var(--ink); }
+  section.notes ul { margin:0; padding-left:20px; } section.notes li { margin:3px 0; }
+  .help { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:18px; margin-top:28px; font-size:14px; color:var(--muted); }
+  .help b { color:var(--text); }
+  code { font-family:Consolas, monospace; font-size:.92em; }
+  footer { margin-top:36px; font-size:12.5px; color:var(--muted); }
+</style>
+</head>
+<body><div class="wrap">
+  <header><svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 40 40">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34317a"/><stop offset="1" stop-color="#1d1b4c"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="37" height="37" rx="8.5" fill="url(#g)"/>
+  <path d="M11 7h18v23.5l-2.25-1.5-2.25 1.5-2.25-1.5-2.25 1.5-2.25-1.5-2.25 1.5-2.25-1.5L11 30.5z" fill="#fff"/>
+  <path d="M15.5 12.5h9M15.5 16h6" stroke="#26245E" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="27.5" cy="27" r="7.2" fill="#fff" stroke="#C7303A" stroke-width="2"/>
+  <path d="M25.4 31v-7.6h2.6a2.2 2.2 0 0 1 0 4.4h-2.6" fill="none" stroke="#C7303A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><div><h1>PowerSaving 1.0.1</h1><p>Savings and loan manager for the group treasurer.</p></div></header>
+  <div class="cards">
+    <div class="card"><h2>Windows</h2><p>Windows 7 to 11, 32-bit and 64-bit. One Setup picks the right one.</p>
+      <a class="btn" href="https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.1/PowerSaving-Setup-v1.0.1.exe" download>Download for Windows</a><span class="meta">PowerSaving-Setup-v1.0.1.exe · 128 MB</span></div>
+    <div class="card"><h2>Mac</h2><p>Apple chip (M1–M4) and Intel. Open the download, then double-click <b>Install PowerSaving</b>.</p>
+      <a class="btn" href="https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.1/PowerSaving-Mac-v1.0.1.zip" download>Download for Mac</a><span class="meta">PowerSaving-Mac-v1.0.1.zip · 172 MB</span></div>
+    <div class="card"><h2>Windows, no install</h2><p>Unzip it completely, then run <code>PowerSaving.exe</code>.</p>
+      <a class="btn ghost" href="https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.1/PowerSaving-v1.0.1-Portable-Windows-x64.zip" download>Download portable</a><span class="meta">PowerSaving-v1.0.1-Portable-Windows-x64.zip · 86 MB</span></div>
+  </div>
+  <div class="help">
+    <div><b>Windows says “Windows protected your PC”?</b><br>The app is not code-signed. Click <b>More info</b>, then <b>Run anyway</b>.</div>
+    <div><b>Mac says it cannot check the app?</b><br>Open System Settings › Privacy &amp; Security and click <b>Open Anyway</b> next to Install PowerSaving.</div>
+    <div><b>Updating?</b><br>Install the new version over the old one. The group's records stay.</div>
+  </div>
+  <section class="notes"><h2 style="margin:0;font:600 20px Bahnschrift, 'Segoe UI', sans-serif">What is new in 1.0.1</h2><p>The rules agreed at the members' meeting are now built in.</p>
+<h3>New</h3>
+<ul>
+<li><b>Flexible loans (the default).</b> The member pays any amount, any time, until the loan is due. In Settings you choose when it is due: a set date each year (December 10) or a term after release (for example 6 months). You can change it on each loan when you release it.</li>
+<li><b>Interest 5% a month</b>, counted on what is still unpaid. Paying within the first month still pays 1 month. A part of a month counts as a full month, or by the day if you choose that in Settings.</li>
+<li><b>Loan limit ₱40,000</b> per member. Only members with ★ special privilege may borrow more.</li>
+<li><b>Processing fee 3%</b>, with a choice in Settings: deduct it when the loan is released, or have it paid with the loan. There is no more documentation fee.</li>
+<li><b>Late savings penalty ₱100</b>, charged the day after the due date, plus another ₱100 each month it stays unpaid. If January, February and March are all unpaid, January has ₱300, February ₱200 and March ₱100.</li>
+<li><b>Late loan penalty is separate</b>, with its own amount in Settings. It shows on its own line when you collect and in the loan update for Messenger.</li>
+<li><b>Collect from many.</b> Tick the members who paid this month's savings (and any late months) in one list. Each member still gets a receipt, and you can print all the receipts at once.</li>
+<li><b>APLL fund.</b> At share-out, 2% of the cycle's income goes to APLL. APLL money stays in the cash box but is never lent, so "Ready for loan" leaves it out. Enter what is already in it in Settings › APLL fund.</li>
+<li><b>Round payouts (optional).</b> Round each payout down to ₱5, ₱10 or ₱100; the extra goes to APLL (₱16,764 → ₱16,760, ₱4 to APLL).</li>
+<li><b>Kept money.</b> The ₱1,000 kept each cycle stays the member's own money. In Settings › Cycle, type the group's total kept money (for example ₱40,000 for 10 members after 4 years); it is shared equally, ₱4,000 each. Each cycle close adds ₱1,000 per member, so ₱40,000 becomes ₱50,000.</li>
+<li><b>Member quits.</b> On the member page: pays out their savings plus all their kept money, less any unpaid loan or penalties, and marks them as left.</li>
+<li><b>Monthly plan for flexible loans.</b> Every flexible loan also shows a month-by-month plan to finish on time: an equal part of the loan each month plus that month's interest. It shows on the loan page, in the Release window and in the Messenger loan update, with each month marked Paid, Next or Behind. It is a guide; members may still pay any amount, any time.</li>
+<li><b>Starting cash comes from the kept money.</b> Each cycle starts with the members' kept money, plus the APLL money, ready for loan.</li>
+<li><b>What each member will receive.</b> The Messenger fund report lists each member's share-out amount if the cycle closed today (savings + income share, less kept money and any loan), and each member's page shows their own amount.</li>
+<li><b>Messenger texts made for phones.</b> The fund report and the loan update use short lines, the key amount first, and simple markers (💰 👥 🏦 🎁). Amounts drop the .00 when whole. In Reports you can tick which parts to include, so a big group report can be sent as two or three shorter messages.</li>
+<li><b>Add many members.</b> On the Members page, "Add many": type or paste the names, one per line (a mobile number after a comma is optional). It shows the member numbers before adding, skips names already in the group, and sets the member-since date and kept money for all of them.</li>
+<li><b>Delete many members.</b> On the Members page, "Delete members…": tick the members to delete. A member with no records is deleted completely. One with old, settled records is taken off the lists and the old receipts stay. A member who still has savings this cycle or an unpaid loan can't be deleted (use <b>Member quits</b> first). It asks once before deleting.</li>
+<li><b>License key.</b> PowerSaving can ask for a license key (PS-XXXX-XXXX-XXXX-XXXX) the first time it opens. You make the keys in the TMS License Manager. After activating once with internet, it works offline. It is off until the license service is set up (docs/LICENSE-AND-UPDATES.md).</li>
+<li><b>Updates inside the app.</b> When a new version is out, PowerSaving says so: Download, then Restart and install. It makes a backup first. Settings › This copy of PowerSaving shows the version and has <b>Check for updates</b>. It is off until the update address is set (docs/LICENSE-AND-UPDATES.md).</li>
+<li>Loan page for flexible loans: balance today, interest so far, and a history of every payment and interest charge, oldest first.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Collect from many showed members as PAID before the cycle started. It now opens on the cycle's first month, and a month with nothing due shows "Not due".</li>
+</ul>
+<h3>Removed</h3>
+<ul>
+<li>Payslips and the payslip-based loan limit.</li>
+<li>Bonus loans. Old bonus loans already released still show until they are paid and the ATM card is returned.</li>
+</ul>
+<h3>Your data</h3>
+<p>The first time 1.0.1 opens, your settings change to the new rules. Loans already released keep their own terms. Your members, savings, loans and receipts stay as they are.</p></section>
+  <footer>Checksums: SHA256SUMS.txt in the GitHub release.</footer>
+</div></body>
+</html>
