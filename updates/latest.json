@@ -1,17 +1,17 @@
 {
-  "version": "1.0.1",
-  "setupUrl": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.1/PowerSaving-Setup-v1.0.1.exe",
-  "sha256": "ea7be5d8ac648c2b5db02afd64c585df2d032aff3e42a82a939b5d09b1117b16",
-  "size": 134267623,
-  "notes": "The rules agreed at the members' meeting are now built in.",
+  "version": "1.0.2",
+  "setupUrl": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.2/PowerSaving-Setup-v1.0.2.exe",
+  "sha256": "7621cf9a2a4f0d5f958f454667a733fbef93518e9bd474b28226c1cb7ce1b258",
+  "size": 134268105,
+  "notes": "Savings paid ahead now show in the right months, every payment and loan is marked cash or online, and the old ATM card bonus loans are gone.",
   "mandatory": false,
   "mac": {
-    "appleChip": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.1/PowerSaving-Mac-v1.0.1.zip",
-    "intel": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.1/PowerSaving-Mac-v1.0.1.zip",
-    "page": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.1/PowerSaving-Mac-v1.0.1.zip",
-    "url": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.1/PowerSaving-Mac-Update-v1.0.1.zip",
-    "sha256": "c5a155b6ccc3f2fe9032acb26eaeae9c08df5e7f2d723739d7e47b3d0ab9a3f3",
-    "size": 157876,
+    "appleChip": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.2/PowerSaving-Mac-v1.0.2.zip",
+    "intel": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.2/PowerSaving-Mac-v1.0.2.zip",
+    "page": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.2/PowerSaving-Mac-v1.0.2.zip",
+    "url": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.2/PowerSaving-Mac-Update-v1.0.2.zip",
+    "sha256": "f858dd34dadf0c53b34ae65d69c1448bdf72cbb713e06d42a5973d2f836be165",
+    "size": 157996,
     "electron": "22.3.27"
   }
 }
