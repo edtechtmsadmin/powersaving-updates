@@ -1,17 +1,17 @@
 {
-  "version": "1.1.1",
-  "setupUrl": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.1.1/PowerSaving-Setup-v1.1.1.exe",
-  "sha256": "02081f9e3bded8e782c6b8a12448d879ffb72f37f1aedb704f71d118e1c3e3cd",
-  "size": 134334646,
-  "notes": "The president and the treasurer are now members in the list, with one name everywhere.",
+  "version": "1.1.2",
+  "setupUrl": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.1.2/PowerSaving-Setup-v1.1.2.exe",
+  "sha256": "b2dba837dd8d973a04030346ddeba823f3ef55bb36f79038eebf81a78297eac4",
+  "size": 134336923,
+  "notes": "The loan plan is chosen once, in Settings, and the phones show it. The late loan penalty can be a fixed amount or a percent.",
   "mandatory": false,
   "mac": {
-    "appleChip": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.1.1/PowerSaving-Mac-v1.1.1.zip",
-    "intel": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.1.1/PowerSaving-Mac-v1.1.1.zip",
-    "page": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.1.1/PowerSaving-Mac-v1.1.1.zip",
-    "url": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.1.1/PowerSaving-Mac-Update-v1.1.1.zip",
-    "sha256": "ca404b87849714d627f9318a1d9857bc4d8495579406bbf721bfa36f4d0c71f1",
-    "size": 203448,
+    "appleChip": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.1.2/PowerSaving-Mac-v1.1.2.zip",
+    "intel": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.1.2/PowerSaving-Mac-v1.1.2.zip",
+    "page": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.1.2/PowerSaving-Mac-v1.1.2.zip",
+    "url": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.1.2/PowerSaving-Mac-Update-v1.1.2.zip",
+    "sha256": "65fdfa8bc43cd2a6f824d857e70164c6f3a08dd7f9884f4ac4afa4d422bcad10",
+    "size": 205005,
     "electron": "22.3.27"
   }
 }
