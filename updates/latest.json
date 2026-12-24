@@ -1,17 +1,17 @@
 {
-  "version": "1.0.4",
-  "setupUrl": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.4/PowerSaving-Setup-v1.0.4.exe",
-  "sha256": "97db87f3c568ba7c123a32fb2b6211728b255005c0ad8aec16d5c68c7c89d82a",
-  "size": 134279487,
-  "notes": "Lighter with many years of receipts, and the treasurer's signature on every new receipt.",
+  "version": "1.1.0",
+  "setupUrl": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.1.0/PowerSaving-Setup-v1.1.0.exe",
+  "sha256": "3e49a7113768cf65d11cdd61a4909fc5513c7bbc44ad02aad9194a5bfcf2cc59",
+  "size": 134327680,
+  "notes": "Members can now see their savings on their phones, and the treasurer can release loans by phone.",
   "mandatory": false,
   "mac": {
-    "appleChip": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.4/PowerSaving-Mac-v1.0.4.zip",
-    "intel": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.4/PowerSaving-Mac-v1.0.4.zip",
-    "page": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.4/PowerSaving-Mac-v1.0.4.zip",
-    "url": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.0.4/PowerSaving-Mac-Update-v1.0.4.zip",
-    "sha256": "fa622f504b4d1fe2c9ac8cfa67ce66b0a43ec52270197552c2e8efefcbc2425e",
-    "size": 165369,
+    "appleChip": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.1.0/PowerSaving-Mac-v1.1.0.zip",
+    "intel": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.1.0/PowerSaving-Mac-v1.1.0.zip",
+    "page": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.1.0/PowerSaving-Mac-v1.1.0.zip",
+    "url": "https://github.com/edtechtmsadmin/powersaving-updates/releases/download/v1.1.0/PowerSaving-Mac-Update-v1.1.0.zip",
+    "sha256": "f175cfabaeb919755ac4bfa6883f1cb8fa41b842ac2f2398130c9a0718bd4b0b",
+    "size": 199018,
     "electron": "22.3.27"
   }
 }
